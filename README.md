@@ -93,14 +93,19 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Uppsala Agentic Access](https://apis.io/agentic-access/uppsala/uppsala-agentic-access/)
+- [Uppsala University Agentic Access](https://apis.io/agentic-access/uppsala/uppsala-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [UcdpApiResponse](https://apis.io/schemas/uppsala/uppsala-apiresponse/)
+- [BattleDeathsDbAPIResponse](https://apis.io/schemas/uppsala/uppsala-battle-deaths-db-apiresponse/)
+- [DyadicDbAPIResponse](https://apis.io/schemas/uppsala/uppsala-dyadic-db-apiresponse/)
 - [GedDb](https://apis.io/schemas/uppsala/uppsala-gedevent/)
+- [NonStateDbAPIResponse](https://apis.io/schemas/uppsala/uppsala-non-state-db-apiresponse/)
+- [OneSidedDbAPIResponse](https://apis.io/schemas/uppsala/uppsala-one-sided-db-apiresponse/)
+- [OrganizedViolenceCYDbAPIResponse](https://apis.io/schemas/uppsala/uppsala-organized-violence-cydb-apiresponse/)
 - [OrganizedViolenceCYDb](https://apis.io/schemas/uppsala/uppsala-organizedviolencecy/)
 - [UcdpPrioConflictDb](https://apis.io/schemas/uppsala/uppsala-ucdpprioconflict/)
 
@@ -108,8 +113,8 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Uppsala Gedevent Structure](https://apis.io/json-structure/uppsala/uppsala-gedevent-structure/)
-- [Uppsala Ucdpprioconflict Structure](https://apis.io/json-structure/uppsala/uppsala-ucdpprioconflict-structure/)
+- [Uppsala University Gedevent Structure](https://apis.io/json-structure/uppsala/uppsala-gedevent-structure/)
+- [Uppsala University Ucdpprioconflict Structure](https://apis.io/json-structure/uppsala/uppsala-ucdpprioconflict-structure/)
 
 #### JSON-LD (1)
 
@@ -127,8 +132,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Uppsala Gedevents Example](https://apis.io/examples/uppsala/uppsala-gedevents-example/)
-- [Uppsala Ucdpprioconflict Example](https://apis.io/examples/uppsala/uppsala-ucdpprioconflict-example/)
+- [Uppsala University Gedevents Example](https://apis.io/examples/uppsala/uppsala-gedevents-example/)
+- [Uppsala University Ucdpprioconflict Example](https://apis.io/examples/uppsala/uppsala-ucdpprioconflict-example/)
 
 #### Collections (7)
 
@@ -142,6 +147,18 @@ Postman and Open Collection request collections.
 - [UCDP - The Public BattleDeaths OrganizedViolenceCY API](https://apis.io/collections/uppsala/open-uppsala-organizedviolencecy-api/)
 - [UCDP - The Public BattleDeaths UcdpPrioConflict API](https://apis.io/collections/uppsala/open-uppsala-ucdpprioconflict-api/)
 
+#### Overlays (7)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Uppsala University Battledeaths Api Phrasing Overlay](https://apis.io/overlays/uppsala/uppsala-battledeaths-api-phrasing-overlay/)
+- [Uppsala University Dyadic Api Phrasing Overlay](https://apis.io/overlays/uppsala/uppsala-dyadic-api-phrasing-overlay/)
+- [Uppsala University Gedevents Api Phrasing Overlay](https://apis.io/overlays/uppsala/uppsala-gedevents-api-phrasing-overlay/)
+- [Uppsala University Nonstate Api Phrasing Overlay](https://apis.io/overlays/uppsala/uppsala-nonstate-api-phrasing-overlay/)
+- [Uppsala University Onesided Api Phrasing Overlay](https://apis.io/overlays/uppsala/uppsala-onesided-api-phrasing-overlay/)
+- [Uppsala University Organizedviolencecy Api Phrasing Overlay](https://apis.io/overlays/uppsala/uppsala-organizedviolencecy-api-phrasing-overlay/)
+- [Uppsala University Ucdpprioconflict Api Phrasing Overlay](https://apis.io/overlays/uppsala/uppsala-ucdpprioconflict-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -153,27 +170,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Uppsala Authentication](https://apis.io/security/uppsala/uppsala-authentication/)
-- [Uppsala Domain Security](https://apis.io/security/uppsala/uppsala-domain-security/)
-- [Uppsala Vulnerability Disclosure](https://apis.io/security/uppsala/uppsala-vulnerability-disclosure/)
+- [Uppsala University Authentication](https://apis.io/security/uppsala/uppsala-authentication/)
+- [Uppsala University Domain Security](https://apis.io/security/uppsala/uppsala-domain-security/)
+- [Uppsala University Vulnerability Disclosure](https://apis.io/security/uppsala/uppsala-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Uppsala Plans Pricing](https://apis.io/plans/uppsala/uppsala-plans-pricing/)
+- [Uppsala University Plans Pricing](https://apis.io/plans/uppsala/uppsala-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Uppsala Rate Limits](https://apis.io/rate-limits/uppsala/uppsala-rate-limits/)
+- [Uppsala University Rate Limits](https://apis.io/rate-limits/uppsala/uppsala-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Uppsala Finops](https://apis.io/finops/uppsala/uppsala-finops/)
+- [Uppsala University Finops](https://apis.io/finops/uppsala/uppsala-finops/)
 
 ## Where to find this API
 
@@ -181,6 +198,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.uu.se/)
 - [Documentation](https://ucdp.uu.se/apidocs/)
+- [Getting started](https://docs.uppmax.uu.se/getting_started/get_started/)
 - [API reference](https://ucdp.uu.se/apidocs/)
 - [Support](https://www.uu.se/en/contact-and-organisation)
 - [Blog](https://www.uu.se/en/news)
@@ -189,18 +207,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 49.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 51.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 58.2 |
+| Discoverability | 73.2 |
+| Contract quality | 68.4 |
 | Contract governance | 35.6 |
-| Operational transparency | 44.7 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 42.1 |
+| Access clarity | 38.3 |
 
-**Agent readiness 24.4** — agent-aware
+**Agent readiness 23.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -225,6 +243,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 34.3** — Education & Research
 
